@@ -1,0 +1,16 @@
+# ninja log v7
+8	558	7905679178970424	CMakeFiles/app.dir/src/players.cpp.obj	eeb15622f2385a40
+11	570	7905679179000409	CMakeFiles/app.dir/src/main.cpp.obj	86692c9eedc7d2d5
+3	573	7905679178925303	CMakeFiles/utils.dir/src/players.cpp.obj	f7440c0f8b91e410
+573	654	7905679184624740	libutils.a	3d212ec3f5f8e2d9
+654	747	7905679185436444	app.exe	c17f9cefb0a108d1
+23	557	7905679605825196	CMakeFiles/app.dir/src/players.cpp.obj	eeb15622f2385a40
+20	558	7905679605795186	CMakeFiles/utils.dir/src/players.cpp.obj	f7440c0f8b91e410
+27	577	7905679605855181	CMakeFiles/app.dir/src/main.cpp.obj	86692c9eedc7d2d5
+558	639	7905679611175048	libutils.a	3d212ec3f5f8e2d9
+639	740	7905679611980200	app.exe	c17f9cefb0a108d1
+24	574	7905681247357600	CMakeFiles/app.dir/src/main.cpp.obj	86692c9eedc7d2d5
+8	536	7905684082676369	CMakeFiles/app.dir/src/players.cpp.obj	eeb15622f2385a40
+5	538	7905684082636102	CMakeFiles/utils.dir/src/players.cpp.obj	f7440c0f8b91e410
+538	616	7905684087971386	libutils.a	3d212ec3f5f8e2d9
+616	713	7905684088748154	app.exe	c17f9cefb0a108d1
